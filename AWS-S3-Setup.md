@@ -44,3 +44,12 @@ Better allow only for logged user only.
 ```
 For heroku
 https://devcenter.heroku.com/articles/s3
+
+
+S3 Credentials for windows ./aws/credentials
+
+```
+[default] 
+aws_access_key_id = AKIA6AFCZ7YSUKCYXROD
+aws_secret_access_key = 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
+```
